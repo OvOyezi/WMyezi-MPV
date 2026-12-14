@@ -1,0 +1,21 @@
+# Runtime / personal playback data
+recent.json
+danmaku-history.json
+watch_later/
+celebi.txt
+window-state.conf
+switch-opts-backup.json
+*.bak
+*.tmp
+*.log
+
+# Compiled binaries, models & TensorRT caches
+*.dll
+*.exe
+*.onnx
+*.engine
+*.engine.cache
+config/vs/trt_cache/
+__pycache__/
+*.pyc
+*.pyo
